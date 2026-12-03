@@ -28,7 +28,7 @@ function App() {
             } else {
                 setError(data.Error);
             }
-        } catch (err) {
+        } catch {
             setError('Error fetching data');
         } finally {
             setLoading(false);
@@ -52,7 +52,7 @@ function App() {
                 setSelectedMovieDetails(prev => ({ ...prev, [id]: data }));
             }
             setSelectedMovieId(id);
-        } catch (err) {
+        } catch {
             setError('Error fetching movie details');
         } finally {
             setLoading(false);
