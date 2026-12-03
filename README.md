@@ -1,94 +1,43 @@
 # Movie Search App
 
-A modern, user-friendly movie search application built with React and Vite. This app allows users to search for movies using the OMDb API, view search results in a uniform grid, and click on a movie card to expand it and display additional details inline.
+A React and Vite app for searching movie titles with the OMDb API. Select a result to see details inside its card.
 
 ## Features
 
-- **Movie Search:** Search for movies by title using the OMDb API.
-- **Inline Movie Details:** Click a movie card to expand it and view extra information (Plot, Genre, IMDB Rating) directly within the card.
-- **Responsive Design:** Modern and responsive layout that adapts to various screen sizes.
-- **UI States:** Smooth handling of loading states, error messages, and transitions.
+- Search movies by title.
+- View posters, release years, and additional movie details.
+- See loading and error states while requests run.
 
-## Demo
+## Run locally
 
-![Movie Search App Demo](src/assets/movie-search-app-screenshot.png)
+1. Get an API key from [OMDb](https://www.omdbapi.com/apikey.aspx).
+2. Clone the repository and install dependencies:
 
-## Getting Started
-
-Follow these instructions to set up and run the project locally.
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v14 or higher recommended)
-- [npm](https://www.npmjs.com/) or [Yarn](https://yarnpkg.com/)
-
-### Installation
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/your-username/movie-search-app.git
-   ```
-
-2. **Navigate to the project directory:**
-
-   ```bash
+   ~~~bash
+   git clone https://github.com/CoreyPhillipsOfficial/movie-search-app.git
    cd movie-search-app
-   ```
-
-3. **Install the dependencies:**
-
-   ```bash
    npm install
-   ```
+   ~~~
 
-### Running the App
-   Start the development server with:
+3. Create a `.env` file in the repository root:
 
-   ```bash
-   npm run dev
-   ```
+   ~~~text
+   VITE_OMDB_API_KEY=your_omdb_key
+   ~~~
 
-   Then open http://localhost:3000 in your browser to see the app in action.
+4. Run `npm run dev` and open the local URL printed by Vite.
 
-### Building for Production
-   To build the app for production, run:
+Vite includes `VITE_` environment variables in the browser bundle. Use a key intended for client-side use and monitor its usage. Do not put a private credential in this file.
 
-   ```bash
-   npm run build
-   ```
+## Checks
 
-   Preview the production build locally with:
-   ```bash
-   npm run preview
-   ```
+- `npm run lint` checks code style.
+- `npm run build` creates a production build.
 
-## Project Structure
-```bash
-movie-search-app/
-├── src/
-│   ├── App.jsx          # Main React component for the app
-│   ├── MovieDetails.jsx # Component to display detailed movie information
-│   ├── App.css          # Component-specific styles
-│   └── index.css        # Global styles
-├── package.json         # Project configuration and dependencies
-└── README.md            # Project documentation
-```
+## Scope
 
-## API
-   This application uses the OMDb API for fetching movie data. Be sure to register for a free API key and update the API_KEY variable in your code if needed.
-
-## Linting
-   To check for code style and linting issues, run:
-
-   ```bash
-   npm run lint
-   ```
+This is a client-side demo. It requires a working OMDb key and network access. It does not store a watchlist or run a backend.
 
 ## License
-   This project is licensed under the MIT License. See the LICENSE file for details.
 
-## Acknowledgments
-- **React**
-- **Vite**
-- **OMDb API**
+MIT. See [LICENSE](LICENSE).
